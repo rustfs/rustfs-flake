@@ -1,18 +1,18 @@
 {
-  "version": "1.0.7",
+  "version": "1.1.0-preview.1",
   "downloadBase": "https://github.com/rustfs/rustfs/releases/download",
   "files": {
     "x86_64-linux": {
-      "name": "rustfs-linux-x86_64-musl-v1.0.7.zip",
-      "sha256": "c90a40ba8cdc1468c71029a4d65fdd13449720183d3a8e00bc61ab09fcd448a5"
+      "name": "rustfs-linux-x86_64-musl-v1.1.0-preview.1.zip",
+      "sha256": "5c38882358ef699b362237472ccb337072d2cee4b6b5d6049c892f6b18f226fd"
     },
     "aarch64-linux": {
-      "name": "rustfs-linux-aarch64-musl-v1.0.7.zip",
-      "sha256": "e2c6d45105dd05df2f35547fbebfacf40dfba6ec4f8c31b86e30934faea79e76"
+      "name": "rustfs-linux-aarch64-musl-v1.1.0-preview.1.zip",
+      "sha256": "cd1bf73c26602852d19a1e2098aaffbeae113e1bb5a6e66df05b911ca38ef865"
     },
     "aarch64-darwin": {
-      "name": "rustfs-macos-aarch64-v1.0.7.zip",
-      "sha256": "4b8c7cf06c9b1c640bf48efdb92f0ab6857cac2836f591f3642c81d2d2f0813f"
+      "name": "rustfs-macos-aarch64-v1.1.0-preview.1.zip",
+      "sha256": "4f216c440bf1524f89ca0383723cdef78a8dbbc27fc843941194abb45c6b68a0"
     }
   }
 }
