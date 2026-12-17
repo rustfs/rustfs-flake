@@ -31,7 +31,7 @@ First, add the flake to your flakes:
 ```nix
 {
   inputs = {
-    rustfs.url = "github:rustfs/rustfs-flake";
+    rustfs.url = "github:rustfs/flake";
     rustfs.inputs.nixpkgs.follows = "nixpkgs";
   };
 }
